@@ -1,0 +1,16 @@
+*{
+  text-align: center;
+}
+.grid-container{
+  background-color: aquamarine;
+}
+
+.contenidos{
+  height: 80vh;
+  background-color: bisque;
+}
+
+
+footer{
+  background-color: brown;
+}
